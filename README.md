@@ -30,8 +30,8 @@ Your users should be able to:
 
 ### Links
 
-- Solution URL: [Github/3-column-preview-card-Component]()
-- Live Site URL: [Frontend-Mentor/3-column-preview-card-Component]()
+- Solution URL: [Github/3-column-preview-card-Component](https://github.com/Genrex7/3-column-preview-card-component)
+- Live Site URL: [Frontend-Mentor/3-column-preview-card-Component](https://genrex7.github.io/3-column-preview-card-component/)
 
 ## My process
 
